@@ -51,7 +51,7 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
       {/* Printed exam cover sheet resting directly on the wooden classroom desk */}
       <div className="relative w-[min(94vw,660px)] paper-elevation rounded-[2px] overflow-hidden -rotate-[0.6deg]">
         <img
-          src="./exam_paper_texture_1798114162149.jpg"
+          src="{examPaperTexture}"
           alt="受験案内用紙"
           referrerPolicy="no-referrer"
           className="pointer-events-none absolute inset-0 w-full h-full object-cover scale-110 select-none"
