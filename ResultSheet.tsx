@@ -1,8 +1,8 @@
 import React, { useMemo, useState } from 'react';
 import { AnsweredRecord, DifficultyConfig, SavedHighScore } from '../types/game';
-import { getJapaneseGradeRank } from '../data/questions';
-import { getEnglishGradeRank } from '../data/questionsEn';
-import { DIFFICULTY_LABELS_EN, Language, UI_TEXT } from '../i18n/translations';
+import { getJapaneseGradeRank } from './questions';
+import { getEnglishGradeRank } from './questionsEn';
+import { DIFFICULTY_LABELS_EN, Language, UI_TEXT } from './translations';
 import { RotateCcw, BookOpen, Copy, Check } from 'lucide-react';
 
 interface ResultSheetProps {
