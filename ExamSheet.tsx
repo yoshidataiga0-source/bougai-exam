@@ -6,7 +6,7 @@ import {
   TextDisruptionMode,
 } from '../types/game';
 import { Pin } from 'lucide-react';
-import { Language, UI_TEXT } from '../i18n/translations';
+import { Language, UI_TEXT } from './translations';
 
 interface ExamSheetProps {
   lang?: Language;
