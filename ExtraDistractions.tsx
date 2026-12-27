@@ -1,6 +1,6 @@
 import React from 'react';
-import { ExtraDistractionItem } from '../types/game';
-import { Language } from '../i18n/translations';
+import { ExtraDistractionItem } from './game';
+import { Language } from './translations';
 
 interface ExtraDistractionsProps {
   lang?: Language;
