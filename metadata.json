@@ -1,6 +1,0 @@
-{
-  "name": "妨害期末試験",
-  "description": "机の上の時計や鉛筆、消しゴム、そして問題文まで動き出して妨害してくるリアル系テスト解答ゲーム。",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
