@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { DifficultyId, HighScoreMap, SubjectId } from '../types/game';
-import { DIFFICULTY_CONFIGS, SUBJECT_OPTIONS } from '../data/questions';
+import { DIFFICULTY_CONFIGS, SUBJECT_OPTIONS } from './questions';
 import { Play, Volume2, VolumeX, Info, X, Globe } from 'lucide-react';
 import {
   DIFFICULTY_LABELS_EN,
