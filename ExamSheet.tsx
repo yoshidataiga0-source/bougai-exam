@@ -4,7 +4,7 @@ import {
   GraphiteStroke,
   Question,
   TextDisruptionMode,
-} from '../types/game';
+} from './game';
 import { Pin } from 'lucide-react';
 import { Language, UI_TEXT } from './translations';
 
