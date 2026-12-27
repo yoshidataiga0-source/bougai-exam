@@ -31,13 +31,13 @@ import {
   pickRandom,
   SUBJECT_OPTIONS,
   toAlienLanguage,
-} from './data/questions';
+} from './questions';
 import {
   CLASSROOM_EVENTS_DATA_EN,
   EXTRA_DISTRACTION_DATA_EN,
   FUNNY_LINES_EN,
   getEnglishGradeRank,
-} from './data/questionsEn';
+} from './questionsEn';
 import {
   CHAOS_STAGE_EN,
   ENTRANCE_SUBJECT_HEADERS_EN,
@@ -47,16 +47,16 @@ import {
   saveLanguage,
   SUBJECT_LABELS_EN,
   UI_TEXT,
-} from './i18n/translations';
-import { soundEngine } from './utils/sound';
-import { DeskClock } from './components/DeskClock';
-import { DeskPencil } from './components/DeskPencil';
-import { DeskEraser } from './components/DeskEraser';
-import { ExamSheet } from './components/ExamSheet';
-import { ClassroomDistractions } from './components/ClassroomDistractions';
-import { ExtraDistractions } from './components/ExtraDistractions';
-import { TitleScreen } from './components/TitleScreen';
-import { ResultSheet } from './components/ResultSheet';
+} from './translations';
+import { soundEngine } from './sound';
+import { DeskClock } from './DeskClock';
+import { DeskPencil } from './DeskPencil';
+import { DeskEraser } from './DeskEraser';
+import { ExamSheet } from './ExamSheet';
+import { ClassroomDistractions } from './ClassroomDistractions';
+import { ExtraDistractions } from './ExtraDistractions';
+import { TitleScreen } from './TitleScreen';
+import { ResultSheet } from './ResultSheet';
 import { Pause, Play, Volume2, VolumeX, LogOut, Wind, Globe } from 'lucide-react';
 
 const HIGHSCORE_STORAGE_KEY = 'distracted_exam_highscores_v1';
