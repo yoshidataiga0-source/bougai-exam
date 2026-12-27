@@ -7,7 +7,7 @@ import {
   Language,
   SUBJECT_LABELS_EN,
   UI_TEXT,
-} from '../i18n/translations';
+} from './translations';
 
 interface TitleScreenProps {
   lang: Language;
