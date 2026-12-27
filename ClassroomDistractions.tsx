@@ -5,7 +5,7 @@ import {
   LooseHandoutEntity,
   PatrolShadowEntity,
   TeacherChatBubble,
-} from '../types/game';
+} from '.game';
 
 import { Language } from '../i18n/translations';
 
