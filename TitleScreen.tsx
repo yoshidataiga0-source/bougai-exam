@@ -8,7 +8,7 @@ import {
   SUBJECT_LABELS_EN,
   UI_TEXT,
 } from './translations';
-
+import examPaperTexture from './exam_paper_texture_1798114162149.jpg';
 interface TitleScreenProps {
   lang: Language;
   selectedSubject: SubjectId;
